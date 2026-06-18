@@ -4,7 +4,8 @@
 # Rust / cargo (kept from your existing setup)
 [ -f "$HOME/.cargo/env" ] && . "$HOME/.cargo/env"
 
-# Homebrew (macOS only)
+# Homebrew (macOS) — for non-login shells (scripts). Login shells re-assert in
+# ~/.zprofile after path_helper to guarantee /opt/homebrew/bin beats /usr/bin.
 [[ -x /opt/homebrew/bin/brew ]] && eval "$(/opt/homebrew/bin/brew shellenv)"
 
 # Secrets

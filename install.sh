@@ -34,6 +34,7 @@ echo "Installing dotfiles from $DOTFILES_DIR..."
 
 # zsh
 link "$DOTFILES_DIR/zsh/.zshenv" "$HOME/.zshenv"
+link "$DOTFILES_DIR/zsh/.zprofile" "$HOME/.zprofile"
 link "$DOTFILES_DIR/zsh/.zshrc" "$HOME/.zshrc"
 
 # git

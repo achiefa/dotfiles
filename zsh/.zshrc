@@ -138,21 +138,12 @@ source <(fzf --zsh)
 #export FZF_DEFAULT_OPTS='--height=40% --preview="cat {}" --preview-window=right:60%:wrap'
 export FZF_DEFAULT_OPTS='--style=full --preview="fzf-preview.sh {}" --bind="focus:transform-header:file ---brief {}"'
 
-export PATH=$PATH:/Users/s2569857/Codes/git-filter-repo
-
-# Homebrew
-export HOMEBREW_PREFIX="/opt/homebrew";
-export HOMEBREW_CELLAR="/opt/homebrew/Cellar";
-export HOMEBREW_REPOSITORY="/opt/homebrew";
-fpath[1,0]="/opt/homebrew/share/zsh/site-functions";
-export PATH="/opt/homebrew/bin:/opt/homebrew/sbin${PATH+:$PATH}";
-[ -z "${MANPATH-}" ] || export MANPATH=":${MANPATH#:}";
-export INFOPATH="/opt/homebrew/share/info:${INFOPATH:-}";
+# NOTE: Homebrew setup and PATH precedence moved to ~/.zprofile (runs after
+# macOS path_helper). Env vars live in ~/.zshenv. This file is interactive-only.
 
 # Toggle whether the computer should sleep or not when the lid is closed
 alias LidCloseSleepDisable='sudo pmset disablesleep 1'
 alias LidCloseSleepEnable='sudo pmset disablesleep 0'
-export PATH="$HOME/.local/bin:$PATH"
 
 # ============================================================
 # dotfiles additions (from template). Appended after oh-my-zsh
