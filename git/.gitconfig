@@ -1,0 +1,11 @@
+[user]
+	email = amedeochiefa@gmail.com
+	name = achiefa
+[http]
+	postBuffer = 524288000
+[apply]
+	whitespace = strip
+[core]
+	whitespace = trailing-space,space-before-tab
+[credential]
+	helper = osxkeychain

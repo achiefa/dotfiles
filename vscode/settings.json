@@ -1,0 +1,260 @@
+{
+    "security.workspace.trust.untrustedFiles": "open",
+    "editor.fontSize": 16,
+    "git.openRepositoryInParentFolders": "never",
+    "cSpell.language": "en-GB",
+    "python.defaultInterpreterPath": "/opt/homebrew/Caskroom/miniconda/base/envs/colibri-dev",
+    "latex-workshop.latex.outDir": "%DIR%/output",
+    "latex-workshop.latex.recipes": [
+
+      {
+        "name": "latexmk ➞ makeFolder ➞ copyPDF",
+        "tools": ["latexmk", "makeFolder", "copyPDF"]
+      },
+      {
+        "name": "makefile ➞ makeFolder ➞ copyPDF",
+        "tools": ["makefile", "makeFolder", "copyPDF"]
+      },
+      // {
+      //     "name": "pdflatex -> bibtex -> pdflatex * 2",
+      //     "tools": [
+      //         "pdflatex",
+      //         "bibtex",
+      //         "pdflatex",
+      //         "pdflatex",
+      //         "makeFolder",
+      //         "copyPDF"
+      //     ]
+      // },
+      // {
+      //   "name": "lualatexmk ➞ makeFolder ➞ copyPDF",
+      //     "tools": ["latexmk (lualatex)", "makeFolder", "copyPDF"]
+      // },
+      // {
+      //     "name": "latexmk",
+      //     "tools": [
+      //         "latexmk"
+      //     ]
+      // },
+      // {
+      //     "name": "latexmk (latexmkrc)",
+      //     "tools": [
+      //         "latexmk_rconly"
+      //     ]
+      // },
+      // {
+      //     "name": "latexmk (lualatex)",
+      //     "tools": [
+      //         "lualatexmk"
+      //     ]
+      // },
+      // {
+      //     "name": "latexmk (xelatex)",
+      //     "tools": [
+      //         "xelatexmk"
+      //     ]
+      // },
+      // {
+      //     "name": "Compile Rnw files",
+      //     "tools": [
+      //         "rnw2tex",
+      //         "latexmk"
+      //     ]
+      // },
+      // {
+      //     "name": "Compile Jnw files",
+      //     "tools": [
+      //         "jnw2tex",
+      //         "latexmk"
+      //     ]
+      // },
+      // {
+      //     "name": "Compile Pnw files",
+      //     "tools": [
+      //         "pnw2tex",
+      //         "latexmk"
+      //     ]
+      // },
+      // {
+      //     "name": "tectonic",
+      //     "tools": [
+      //         "tectonic"
+      //     ]
+      // }
+    ],
+    "latex-workshop.latex.tools": [
+        {
+          "name": "pdflatex",
+          "command": "pdflatex",
+          "args": ["%DOC%"],
+          "env": {}
+        },
+        {
+          "name": "bibtex",
+          "command": "bibtex",
+          "args": ["%DOC%"],
+          "env": {}
+        },
+        {
+          "name": "latexmk",
+          "command": "latexmk",
+          "args": [
+            "-shell-escape",
+            "-synctex=1",
+            "-interaction=nonstopmode",
+            "-file-line-error",
+            "-pdf",
+            "-outdir=%OUTDIR%",
+            "%DOC%"
+          ],
+          "env": {}
+        },
+        {
+          "name": "latexmk (lualatex)",
+          "command": "latexmk",
+          "args": [
+            "-lualatex",
+            "-shell-escape",
+            "-synctex=1",
+            "-interaction=nonstopmode",
+            "-file-line-error",
+            "-outdir=%OUTDIR%",
+            "%DOC%"
+          ],
+          "env": {}
+        },
+        {
+          "name": "makeFolder",
+          "command": "mkdir",
+          "args": [ 
+              "-p", 
+              "%DIR%/pdfs/"
+          ],
+          "env": {}
+        },
+        {
+          "name": "copyPDF",
+          "command": "cp",
+          "args": [ 
+              "%OUTDIR%/%DOCFILE%.pdf", 
+              "%DIR%/pdfs/"
+          ],
+          "env": {}
+        },
+        {
+          "name": "makefile",
+          "command": "make",
+          "args": [
+            "-C",
+            "%DIR%",
+            "OUTDIR=%OUTDIR%",
+          ],
+          "env": {}
+        }
+    ],
+    "cmake.showOptionsMovedNotification": false,
+    "jupyter.askForKernelRestart": false,
+    "window.zoomLevel": -1,
+    "gitlens.rebaseEditor.ordering": "asc",
+    "cmake.pinnedCommands": [
+        "cmake.configure",
+        "workbench.action.tasks.configureTaskRunner",
+        "workbench.action.tasks.runTask"
+    ],
+    "cmake.configureOnOpen": false,
+    "editor.tabSize": 2,
+    "doxdocgen.generic.authorName": "Amedeo Chiefa",
+    "doxdocgen.generic.authorEmail": "amedeochiefa@gmail.com",
+    "doxdocgen.generic.useGitUserEmail": true,
+    "gitlens.graph.minimap.enabled": false,
+    "gitlens.graph.minimap.dataType": "lines",
+    "cmake.showConfigureWithDebuggerNotification": false,
+    "cmake.automaticReconfigure": false,
+    "cmake.configureOnEdit": false,
+    "latex-workshop.bibtex-format.tab": "1 space2",
+    "editor.detectIndentation": false,
+    "editor.minimap.enabled": false,
+    "[cpp]": {
+
+      "editor.wordBasedSuggestions": "off",
+      "editor.suggest.insertMode": "replace",
+      "editor.semanticHighlighting.enabled": true
+    },
+    "C_Cpp.default.cppStandard": "c++20",
+    "editor.stickyScroll.enabled": false,
+    "github.copilot.advanced": {
+      "authProvider": "github"
+    },
+    "githubPullRequests.pullBranch": "never",
+    "github.copilot.nextEditSuggestions.enabled": true,
+    "github.copilot.enable": {
+      "*": true,
+      "plaintext": false,
+      "markdown": true,
+      "scminput": false,
+      "cpp": true,
+      "latex": true,
+      "python": true,
+      "c": true,
+      "javascript": true,
+      "objective-c": true,
+      "yaml": false
+    },
+    "makefile.configureOnOpen": true,
+    "explorer.fileNesting.patterns": {
+      "*.ts": "${capture}.js",
+      "*.js": "${capture}.js.map, ${capture}.min.js, ${capture}.d.ts",
+      "*.jsx": "${capture}.js",
+      "*.tsx": "${capture}.ts",
+      "tsconfig.json": "tsconfig.*.json",
+      "package.json": "package-lock.json, yarn.lock, pnpm-lock.yaml, bun.lockb, bun.lock",
+      "*.sqlite": "${capture}.${extname}-*",
+      "*.db": "${capture}.${extname}-*",
+      "*.sqlite3": "${capture}.${extname}-*",
+      "*.db3": "${capture}.${extname}-*",
+      "*.sdb": "${capture}.${extname}-*",
+      "*.s3db": "${capture}.${extname}-*"
+    },
+    "workbench.editor.revealIfOpen": true,
+    "window.openFilesInNewWindow": "on",
+    "workbench.editor.enablePreview": false,
+    "gitlens.ai.model": "vscode",
+    "gitlens.ai.vscode.model": "copilot:gpt-4.1",
+    "latex-workshop.latex.recipe.default": "lastUsed",
+    "diffEditor.ignoreTrimWhitespace": false,
+    "jupyter.widgetScriptSources": [
+      "jsdelivr.com",
+      "unpkg.com"
+    ],
+    "githubPullRequests.codingAgent.enabled": false,
+    "files.associations": {
+      "*.h": "cpp"
+    },
+    "claudeCode.preferredLocation": "panel",
+    "latex-workshop.latex.clean.subfolder.enabled": true,
+    "latex-workshop.latex.autoBuild.run": "onSave",
+    "workbench.colorTheme": "Dark Modern",
+
+    // --- dotfiles additions (from template, non-clashing) ---
+    "claudeCode.selectedModel": "opus",
+    "claudeCode.useTerminal": true,
+    "python.terminal.activateEnvironment": true,
+    "python.terminal.activateEnvInCurrentTerminal": true,
+    "terminal.integrated.profiles.linux": {
+        "zsh": {
+            "path": "zsh"
+        }
+    },
+    "terminal.integrated.defaultProfile.linux": "zsh",
+    "remote.SSH.permitPtyAllocation": true,
+    "remote.SSH.defaultExtensions": [
+        "anthropic.claude-code",
+        "ms-python.python",
+        "ms-python.vscode-pylance"
+    ],
+    "explorer.confirmDelete": false,
+    "workbench.editor.empty.hint": "hidden",
+    "security.workspace.trust.banner": "never",
+    "security.workspace.trust.enabled": false,
+    "terminal.integrated.initialHint": false,
+}

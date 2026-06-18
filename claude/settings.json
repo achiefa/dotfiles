@@ -1,0 +1,53 @@
+{
+  "model": "opus",
+  "enabledPlugins": {
+    "clangd-lsp@claude-plugins-official": true
+  },
+  "permissions": {
+    "allow": [
+      "Bash(ls:*)",
+      "WebFetch",
+      "WebSearch",
+      "Bash(wc:*)",
+      "Read(//opt/homebrew/Caskroom/miniconda/base/envs/colibri-dev/**)",
+      "Bash(pip show:*)",
+      "Bash(conda run:*)",
+      "Read(//Users/s2569857/Codes/colibri/colibri/ntk/**)",
+      "Bash(ls /Users/s2569857/Documents/Physics/PhD/IG_notes/*.aux)",
+      "Bash(ls /Users/s2569857/Documents/Physics/PhD/IG_notes/**/*.aux)",
+      "Bash(python -c \"import validphys.theorycovariance.higher_twist_functions as m; print\\(m.__file__\\)\")",
+      "Read(//Users/s2569857/Codes/NNPDF4.0/nnpdf/validphys2/src/validphys/theorycovariance/**)",
+      "Read(//Users/s2569857/Codes/NNPDF4.0/**)",
+      "Bash(python -c ':*)",
+      "Read(//Users/s2569857/Documents/Physics/PhD/IG_notes/**)",
+      "Bash(zcat /Users/s2569857/Documents/Physics/papers/dis_ntk_paper/output/master.synctex.gz)",
+      "Bash(gunzip -c /Users/s2569857/Documents/Physics/papers/dis_ntk_paper/output/master.synctex.gz)",
+      "Bash(gunzip -c /Users/s2569857/PhD/IG_notes/output/master.synctex.gz)",
+      "Read(//Users/s2569857/**)",
+      "Bash(latexmk --version)",
+      "Bash(synctex --version)",
+      "Bash(jupyter nbconvert *)",
+      "Bash(python -c ' *)",
+      "Bash(pdflatex -interaction=nonstopmode -halt-on-error mode_tracking.tex)",
+      "Bash(echo \"exit=$?\")",
+      "Read(//tmp/**)",
+      "Bash(ls -la mode_tracking.pdf)",
+      "Read(//private/tmp/**)",
+      "Bash(rm -f mode_tracking.aux mode_tracking.log mode_tracking.out)",
+      "Bash(python -)",
+      "Bash(python ntkanalysis.py 260527-ac-01-ntk-sgd --thcovmat_if_present --current_fit_label \"Test current fit label\" --title \"Test NTK analysis\" --author \"Amedeo Chiefa\" --keywords \"NTK\")",
+      "Bash(grep -rn \"collect\\(\" . --include=\"*.py\")",
+      "Bash(grep -rn \"collect\\(\" *.py plotting/*.py)",
+      "Bash(python -c \"import colibri.ntk, os; print\\(os.path.dirname\\(colibri.ntk.__file__\\)\\)\")",
+      "Bash(python -c \"import colibri.ntk.plotntk as m; print\\(m.__file__\\)\")",
+      "Bash(python -c \"import ntkdis, ntkdis.analysistemplate as t; print\\(ntkdis.__file__\\); print\\(t.template_path\\)\")"
+    ],
+    "deny": [
+      "Read(~/.secrets/*)",
+      "Read(*/secrets/*.env)",
+      "Bash(cat ~/.secrets/*)",
+      "Bash(cat */secrets/*.env)"
+    ]
+  },
+  "skipDangerousModePermissionPrompt": true
+}
